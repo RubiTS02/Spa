@@ -1,0 +1,17 @@
+{
+  "public/images/bg.jpeg": {
+    "file": "assets/bg-CDfXGEXI.jpeg",
+    "src": "public/images/bg.jpeg"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-BDKpgGKG.css",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-BURst4Xd.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  }
+}
